@@ -1,6 +1,6 @@
 # Crypto deposits and withdrawals suspended right now, by exchange
 
-As of Dec 26, 2026, 21:59 UTC, 93 coins are closed for withdrawal or deposit on Bitget, KuCoin, Gate and WhiteBIT, by the exchanges' own data. Withdrawals are closed for 19 on Gate, 16 on KuCoin, 13 on Bitget and 8 on WhiteBIT. Closed on more than one of them: GALA, GUN, INIT, KLV, LAT, ILY, MANTA and NEO.
+As of Dec 26, 2026, 22:14 UTC, 94 coins are closed for withdrawal or deposit on Bitget, KuCoin, Gate and WhiteBIT, by the exchanges' own data. Withdrawals are closed for 19 on Gate, 16 on KuCoin, 14 on Bitget and 8 on WhiteBIT. Closed on more than one of them: GALA, GUN, INIT, KLV, LAT, ILY, MANTA and NEO.
 
 Other exchanges say it in notices: 62 suspension notices of the last 30 days have no resume notice yet. The newest: MANTA network (XT.COM, Dec 26, 2026); TON network (Bitunix, Dec 25, 2026); FUEL (KuCoin, Dec 25, 2026); GNOT (KuCoin, Dec 25, 2026); VERITY (KuCoin, Dec 25, 2026); GALA (Bitrue, Dec 25, 2026).
 
@@ -10,10 +10,10 @@ No exchange-wide stop is counted here, only coins and networks. Is a whole excha
 
 | Exchange | Withdrawals closed | Deposits closed | How it is known |
 |---|---|---|---|
-| KuCoin | GALA, GUN, INIT, KLV, ILY, NEO, SUPRA, TAC, ARTFI, GAS, LUMIA, NIBI, PNUT, SENT and 2 more | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, ILY, NEO, SUPRA, TAC, ARTFI, HEI and 31 more | its own open data, Dec 26, 2026, 21:59 UTC |
-| Gate | GALA, GUN, INIT, KLV, LAT, FUEL, SUPRA, HEI, JELLYJELLY, KYO, ERA, GEOD, HONEY, MCDX and 5 more | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, SUPRA, ARTFI, HEI, JELLYJELLY, KYO, DAG and 26 more | its own open data, Dec 26, 2026, 21:59 UTC |
-| Bitget | GALA, GUN, INIT, KLV, LAT, ILY, MANTA, TAC, GMT, HIVE, ME, METIS, PEAQ | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, ILY, MANTA, TAC, RAVE, METIS, PEAQ and 9 more | its own open data, Dec 26, 2026, 21:59 UTC |
-| WhiteBIT | GALA, MANTA, NEO, ACE, BABY, DYM, HAI, MWC | GALA, MANTA, NEO, ACE, BABY, DYM, HAI, MWC | its own open data, Dec 26, 2026, 21:59 UTC |
+| KuCoin | GALA, GUN, INIT, KLV, ILY, NEO, SUPRA, TAC, ARTFI, GAS, LUMIA, NIBI, PNUT, SENT and 2 more | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, ILY, NEO, SUPRA, TAC, ARTFI, HEI and 31 more | its own open data, Dec 26, 2026, 22:14 UTC |
+| Gate | GALA, GUN, INIT, KLV, LAT, FUEL, SUPRA, HEI, JELLYJELLY, KYO, ERA, GEOD, HONEY, MCDX and 5 more | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, SUPRA, ARTFI, HEI, JELLYJELLY, KYO, DAG and 26 more | its own open data, Dec 26, 2026, 22:14 UTC |
+| Bitget | GALA, GUN, INIT, KLV, LAT, ILY, MANTA, TAC, COLLECT, GMT, HIVE, ME, METIS, PEAQ | GALA, GUN, INIT, KLV, LAT, FUEL, NES, TLOS, ILY, MANTA, TAC, RAVE, METIS, PEAQ and 9 more | its own open data, Dec 26, 2026, 22:14 UTC |
+| WhiteBIT | GALA, MANTA, NEO, ACE, BABY, DYM, HAI, MWC | GALA, MANTA, NEO, ACE, BABY, DYM, HAI, MWC | its own open data, Dec 26, 2026, 22:14 UTC |
 | XT.COM | MANTA network, XDC network, CTM network, PEAQ network, XT_XSC network, STX network, BIHELIX network, INI network, ZILEVM network, METIS network | MANTA network, XDC network, CTM network, XT_XSC network, STX network, INI network, METIS network | 10 notices without a word of reopening, the newest Dec 26, 2026 |
 | Bitunix | TON network | TON network | 1 notice without a word of reopening, the newest Dec 25, 2026 |
 | Bitrue | GALA | GALA | 1 notice without a word of reopening, the newest Dec 25, 2026 |
@@ -21,7 +21,7 @@ No exchange-wide stop is counted here, only coins and networks. Is a whole excha
 | Binance | BTC | BTC | 1 notice without a word of reopening, the newest Dec 24, 2026 |
 | Bybit | NEAR, GRAM | NEAR, GRAM | 2 notices without a word of reopening, the newest Dec 7, 2026 |
 
-## Coins closed right now (93)
+## Coins closed right now (94)
 
 | Coin | Withdrawals closed on | Deposits closed on | Seen closing |
 |---|---|---|---|
@@ -51,6 +51,7 @@ No exchange-wide stop is counted here, only coins and networks. Is a whole excha
 | [XCN](https://cryptomarkets.cc/markets/xcn) | open | KuCoin, Gate |  |
 | [ACE](https://cryptomarkets.cc/markets/ace) | WhiteBIT | WhiteBIT |  |
 | [BABY](https://cryptomarkets.cc/markets/baby) | WhiteBIT | WhiteBIT | Dec 26, 2026, 05:37 UTC |
+| [COLLECT](https://cryptomarkets.cc/markets/collect) | Bitget | open | Dec 26, 2026, 22:14 UTC |
 | [DYM](https://cryptomarkets.cc/markets/dym) | WhiteBIT | WhiteBIT |  |
 | [ERA](https://cryptomarkets.cc/markets/era) | Gate | open |  |
 | [GAS](https://cryptomarkets.cc/markets/gas) | KuCoin | KuCoin |  |
