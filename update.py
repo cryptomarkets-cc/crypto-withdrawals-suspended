@@ -89,14 +89,22 @@ def readme(d: dict) -> str:
     out = ["# Crypto deposits and withdrawals suspended right now, by exchange", ""]
     if live:
         w = {x["exchange"]: sum(x["exchange"] in c["withdrawalsClosedOn"] for c in coins) for x in live["exchanges"]}
+        w = {x: n for x, n in w.items() if n}
         many = [c["asset"] for c in coins if len(c["withdrawalsClosedOn"]) >= 2][:8]
-        out += [f"As of {day(at[:16])}, {len(coins)} coin{'s are' if len(coins) != 1 else ' is'} closed for withdrawal or deposit on {names([x['exchange'] for x in live['exchanges']])}, by the exchanges' own data. Withdrawals are closed for "
+        shut = [x["exchange"] for x in live["exchanges"] if any(x["exchange"] in c["withdrawalsClosedOn"] + c["depositsClosedOn"] for c in coins)]
+        out += [f"As of {day(at[:16])}, {len(coins)} coin{'s are' if len(coins) != 1 else ' is'} closed for withdrawal or deposit on {names(shut)}, by the exchanges' own data. Withdrawals are closed for "
                 + names([f"{n} on {x}" for x, n in sorted(w.items(), key=lambda i: -i[1])]) + "."
                 + (f" Closed on more than one of them: {names(many)}." if many else ""), ""]
+    pages = (live or {}).get("statusPages") or []
+    if pages:
+        out += ["On their own status pages: " + "; ".join(f"{p['exchange']}: {md(p['title']).rstrip('.')} (since {day(p['since'][:10])})" for p in pages[:6]) + ".", ""]
     newest = list(dict.fromkeys(f"{subject(n)} ({n['exchange']}, {day(n['publishedAt'][:10])})" for n in open_))[:6]
     out += [f"Other exchanges say it in notices: {len(open_)} suspension notices of the last {d['windowDays']} days have no resume notice yet. The newest: {'; '.join(newest)}.", "",
             f"No exchange-wide stop is counted here, only coins and networks. Is a whole exchange down? See [exchange status]({SITE}/exchanges/status). The same list live, refreshed every 15 minutes: [{SITE.split('//')[1]}/notices/wallets/now]({SITE}/notices/wallets/now).", ""]
     out += ["## By exchange", "", *by_exchange(d), ""]
+    if pages:
+        out += ["## On the exchanges' status pages now", "", "In the exchange's own words. Kraken and Coinbase report a closed coin or network there.", "", "| Since | Exchange | Incident | What it says |", "|---|---|---|---|"]
+        out += [f"| {day(p['since'][:16])} | {md(p['exchange'])} | [{md(p['title'])}]({p['url']}) | {md(p['says'] or '')} |" for p in pages] + [""]
     if live:
         out += [f"## Coins closed right now ({len(coins)})", "", *coin_table(coins), ""]
     out += [f"## Suspension notices without a resume notice ({len(open_)})", "", *notice_table(open_), ""]
@@ -107,8 +115,9 @@ def readme(d: dict) -> str:
         out += ["## Networks an exchange stops supporting", "", "| Announced | Exchange | Network or coin | From | Exchange's notice |", "|---|---|---|---|---|"]
         out += [f"| {day(n['publishedAt'][:10])} | {md(n['exchange'])} | {md(subject(n))} | {day(n['effectiveAt'][:10]) if n.get('effectiveAt') else 'see the notice'} | [{md(n['title'])}]({n['url']}) |" for n in d["networkSupportEnded"]] + [""]
     out += ["## How to read it", "",
-            "- KuCoin, Gate, Bitget and WhiteBIT publish the state of every coin openly, so for them the list is what the exchange itself shows. A coin counts as closed when every network of it is closed there; one closed network of several is not in the list.",
-            "- Binance, OKX, Bybit, MEXC, XT.COM, Bithumb and the others are followed by their notices. An exchange does not always announce that it has opened a coin again, so \"no resume notice yet\" does not prove that it is still closed.",
+            f"- {names([x['exchange'] for x in live['exchanges']]) if live else 'Some exchanges'} publish the state of every coin openly, so for them the list is what the exchange itself shows. A coin counts as closed when every network of it is closed there; one closed network of several is not in the list.",
+            "- Kraken, Coinbase, Bitstamp and a few more tell it on their status pages.",
+            "- Binance, OKX, Bybit, MEXC and the others are followed by their notices. An exchange does not always announce that it has opened a coin again, so \"no resume notice yet\" does not prove that it is still closed.",
             "- Coins that wait for their delisting often stay closed for good.",
             "- Before you send anything, open the deposit or withdrawal page of the exchange. It always wins over this list.", "",
             "## Data", "",
