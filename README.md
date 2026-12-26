@@ -1,6 +1,8 @@
 # Crypto deposits and withdrawals suspended right now, by exchange
 
-As of Dec 26, 2026, 22:30 UTC, 134 coins are closed for withdrawal or deposit on Bitget, KuCoin, Bithumb, Gate, XT.COM, Bitfinex, WhiteBIT and Bitvavo, by the exchanges' own data. Withdrawals are closed for 34 on XT.COM, 18 on Gate, 16 on KuCoin, 14 on Bitget, 8 on WhiteBIT, 7 on Bitvavo, 5 on Bithumb and 3 on Bitfinex. Closed on more than one of them: GALA, INIT, NEO, MANTA, XCN, GAS, GUN and KLV.
+As of Dec 26, 2026, 23:00 UTC, 135 coins are closed for withdrawal or deposit on Bitget, KuCoin, Bithumb, Gate, XT.COM, Bitfinex, WhiteBIT and Bitvavo, by the exchanges' own data. Withdrawals are closed for 34 on XT.COM, 18 on Gate, 16 on KuCoin, 14 on Bitget, 8 on WhiteBIT, 8 on Bitvavo, 5 on Bithumb and 3 on Bitfinex. Closed on more than one of them: GALA, INIT, NEO, MANTA, XCN, GAS, GUN and KLV.
+
+On their own status pages: Kraken: Gno.land (GNOT) Funding Delays (since Dec 26, 2026); Kraken: Onyx (XCN) deposits degraded performance (since Dec 24, 2026); Kraken: Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues (since Dec 23, 2026); Kraken: TAC (TAC) - The Open Network Funding Delays (since Dec 21, 2026); Kraken: Gala Games (GALA) Funding Delays (since Dec 18, 2026); Kraken: Stablr USD (USDR) and Stablr Euro (EURR) Funding Methods Halted (since May 24, 2026).
 
 Other exchanges say it in notices: 62 suspension notices of the last 30 days have no resume notice yet. The newest: MANTA network (XT.COM, Dec 26, 2026); TON network (Bitunix, Dec 25, 2026); FUEL (KuCoin, Dec 25, 2026); GNOT (KuCoin, Dec 25, 2026); VERITY (KuCoin, Dec 25, 2026); GALA (Bitrue, Dec 25, 2026).
 
@@ -10,22 +12,38 @@ No exchange-wide stop is counted here, only coins and networks. Is a whole excha
 
 | Exchange | Withdrawals closed | Deposits closed | How it is known |
 |---|---|---|---|
-| KuCoin | GALA, INIT, NEO, GAS, GUN, KLV, ZIL, WAVES, ILY, LUMIA, SUPRA, TAC, ARTFI, NIBI and 2 more | GALA, INIT, NEO, XCN, GAS, GUN, KLV, ZIL, JELLYJELLY, LAT, WAVES, FUEL, DAG, KOR and 31 more | its own open data, Dec 26, 2026, 22:30 UTC |
-| Gate | GALA, INIT, GUN, KLV, JELLYJELLY, LAT, FUEL, RUNE, SUPRA, HEI, KYO, ERA, GEOD, HONEY and 4 more | GALA, INIT, XCN, GUN, KLV, JELLYJELLY, LAT, FUEL, DAG, KOR, NES, TLOS, SUPRA, ARTFI and 26 more | its own open data, Dec 26, 2026, 22:30 UTC |
-| XT.COM | GALA, NEO, MANTA, XCN, ZIL, JELLYJELLY, WAVES, DYM, HIVE, PEAQ, RUNE, USTBL, AI, BLESS and 20 more | GALA, NEO, MANTA, XCN, ZIL, JELLYJELLY, WAVES, DAG, KOR, DYM, HIVE, PEAQ, RUNE, USTBL and 25 more | its own open data, Dec 26, 2026, 22:30 UTC |
-| Bitget | GALA, INIT, MANTA, GUN, KLV, LAT, HIVE, ILY, PEAQ, TAC, COLLECT, GMT, ME, METIS | GALA, INIT, MANTA, GUN, KLV, LAT, FUEL, NES, TLOS, ILY, PEAQ, TAC, RAVE, METIS and 9 more | its own open data, Dec 26, 2026, 22:30 UTC |
-| Bithumb | INIT, NEO, MANTA, XCN, GAS | INIT, NEO, MANTA, XCN, GAS, WAVES, ACE, PUMPBTC, PYR, 0G, AHT, APE, CVC, FLUX and 4 more | its own open data, Dec 26, 2026, 22:30 UTC |
-| WhiteBIT | GALA, NEO, MANTA, DYM, ACE, BABY, HAI, MWC | GALA, NEO, MANTA, DYM, ACE, BABY, HAI, MWC | its own open data, Dec 26, 2026, 22:30 UTC |
-| Bitvavo | GALA, INIT, NEO, GAS, ZIL, LUMIA, ARK | GALA, INIT, NEO, GAS, ZIL, LUMIA, ARK | its own open data, Dec 26, 2026, 22:30 UTC |
-| Bitfinex | USTBL, DOGE, ZEC | USTBL, DOGE, ZEC | its own open data, Dec 26, 2026, 22:30 UTC |
-| Bitstamp | none | none | its own open data, Dec 26, 2026, 22:30 UTC |
+| KuCoin | GALA, INIT, NEO, GAS, GUN, KLV, ZIL, WAVES, ILY, LUMIA, SUPRA, TAC, ARTFI, NIBI and 2 more | GALA, INIT, NEO, XCN, GAS, GUN, KLV, ZIL, JELLYJELLY, LAT, WAVES, FUEL, DAG, KOR and 31 more | its own open data, Dec 26, 2026, 23:00 UTC |
+| Gate | GALA, INIT, GUN, KLV, JELLYJELLY, LAT, FUEL, RUNE, SUPRA, HEI, KYO, ERA, GEOD, HONEY and 4 more | GALA, INIT, XCN, GUN, KLV, JELLYJELLY, LAT, FUEL, DAG, KOR, NES, TLOS, SUPRA, ARTFI and 26 more | its own open data, Dec 26, 2026, 23:00 UTC |
+| XT.COM | GALA, NEO, MANTA, XCN, ZIL, JELLYJELLY, WAVES, DYM, HIVE, PEAQ, RUNE, USTBL, AI, BLESS and 20 more | GALA, NEO, MANTA, XCN, ZIL, JELLYJELLY, WAVES, DAG, KOR, DYM, HIVE, PEAQ, RUNE, USTBL and 25 more | its own open data, Dec 26, 2026, 23:00 UTC |
+| Bitget | GALA, INIT, MANTA, GUN, KLV, LAT, HIVE, ILY, PEAQ, TAC, COLLECT, GMT, ME, METIS | GALA, INIT, MANTA, GUN, KLV, LAT, FUEL, NES, TLOS, ILY, PEAQ, TAC, RAVE, METIS and 9 more | its own open data, Dec 26, 2026, 23:00 UTC |
+| Bithumb | INIT, NEO, MANTA, XCN, GAS | INIT, NEO, MANTA, XCN, GAS, WAVES, ACE, PUMPBTC, PYR, 0G, AHT, APE, CVC, FLUX and 4 more | its own open data, Dec 26, 2026, 23:00 UTC |
+| WhiteBIT | GALA, NEO, MANTA, DYM, ACE, BABY, HAI, MWC | GALA, NEO, MANTA, DYM, ACE, BABY, HAI, MWC | its own open data, Dec 26, 2026, 23:00 UTC |
+| Bitvavo | GALA, INIT, NEO, GAS, ZIL, LUMIA, ARK, KSM | GALA, INIT, NEO, GAS, ZIL, LUMIA, ARK, KSM | its own open data, Dec 26, 2026, 23:00 UTC |
+| Bitfinex | USTBL, DOGE, ZEC | USTBL, DOGE, ZEC | its own open data, Dec 26, 2026, 23:00 UTC |
+| Bitstamp | none | none | its own open data, Dec 26, 2026, 23:00 UTC |
 | Bitunix | TON network | TON network | 1 notice without a word of reopening, the newest Dec 25, 2026 |
 | Bitrue | GALA | GALA | 1 notice without a word of reopening, the newest Dec 25, 2026 |
 | MEXC | GNOT, QUBIC, XCN, GUN, CTM, CHZ2, GEOD on Polygon, GALA, SUPRA, METIS, INIT, ZIL, CFX, HIVE and 5 more | GNOT, QUBIC, XCN, GUN, CTM, CHZ2, GEOD on Polygon, GALA, SUPRA, TLOS, METIS, INIT, ZIL, CFX and 8 more | 22 notices without a word of reopening, the newest Dec 25, 2026 |
 | Binance | BTC | BTC | 1 notice without a word of reopening, the newest Dec 24, 2026 |
 | Bybit | NEAR, GRAM | NEAR, GRAM | 2 notices without a word of reopening, the newest Dec 7, 2026 |
 
-## Coins closed right now (134)
+## On the exchanges' status pages now
+
+In the exchange's own words. Kraken and Coinbase report a closed coin or network there.
+
+| Since | Exchange | Incident | What it says |
+|---|---|---|---|
+| Dec 26, 2026, 13:17 UTC | Kraken | [Gno.land (GNOT) Funding Delays](https://stspg.io/ss1w28t74x16) | Withdrawals are currently unavailable, and deposits already sent may take longer than usual to be credited. |
+| Dec 24, 2026, 13:48 UTC | Kraken | [Onyx (XCN) deposits degraded performance.](https://stspg.io/dvtn6vt765pb) | Onyx (XCN) deposits have been temporarily disabled, our team is currently investigating the issue. |
+| Dec 23, 2026, 11:39 UTC | Kraken | [Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues](https://stspg.io/40nzkjs21rd2) | We are investigating an issue preventing clients from depositing and withdrawing Brazilian Real (BRL) via PIX, Mexican Peso (MXN) via SPEI, and Argentine Peso (ARS) via domestic bank transfers. |
+| Dec 21, 2026, 07:37 UTC | Kraken | [TAC (TAC) - The Open Network Funding Delays](https://stspg.io/1lz4pnr8pmqg) | Deposits may be delayed at this time. |
+| Dec 18, 2026, 21:38 UTC | Kraken | [Gala Games (GALA) Funding Delays](https://stspg.io/v9zkb67gb6b8) | Deposits and withdrawals may be delayed or temporarily unavailable at this time. |
+| May 24, 2026, 06:19 UTC | Kraken | [Stablr USD (USDR) and Stablr Euro (EURR) Funding Methods Halted](https://stspg.io/vxhf1h9y715y) | We have temporarily paused deposits and withdrawals for USDR and EURR due to an issue affecting the underlying smart contract. |
+| Dec 24, 2026, 17:01 UTC | Coinbase | [Disabled Sends/Receives - SEIEVM Network](https://stspg.io/jfmjx66005ct) | We are aware that users are unable to send or receive on SEIEVM Network. |
+| Dec 3, 2026, 06:53 UTC | Bitstamp | [ApeCoin (APE) Deposits Temporarily Halted](https://stspg.io/4dwntk1079v9) | Deposits of APE (ApeCoin) are temporarily halted. |
+| Dec 19, 2026, 12:19 UTC | Crypto.com | [KuCoin deposits currently restricted](https://stspg.io/9p60smf4dxyl) |  |
+
+## Coins closed right now (135)
 
 | Coin | Withdrawals closed on | Deposits closed on | Seen closing |
 |---|---|---|---|
@@ -86,6 +104,7 @@ No exchange-wide stop is counted here, only coins and networks. Is a whole excha
 | [HAI](https://cryptomarkets.cc/markets/hai) | WhiteBIT | WhiteBIT |  |
 | [HONEY](https://cryptomarkets.cc/markets/honey) | Gate | Gate |  |
 | [KDA](https://cryptomarkets.cc/markets/kda) | XT.COM | XT.COM |  |
+| [KSM](https://cryptomarkets.cc/markets/ksm) | Bitvavo | Bitvavo | Dec 26, 2026, 22:45 UTC |
 | [LPT](https://cryptomarkets.cc/markets/lpt) | XT.COM | open |  |
 | [ME](https://cryptomarkets.cc/markets/me) | Bitget | open | Dec 26, 2026, 03:52 UTC |
 | [MEGA](https://cryptomarkets.cc/markets/mega) | XT.COM | XT.COM |  |
