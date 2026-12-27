@@ -1,4 +1,5 @@
 published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,title,notice
+2026-12-26T02:24Z,Bithumb,MANTA,,both,,,Temporary Suspension of Deposits and Withdrawals for MANTA,https://feed.bithumb.com/notice/1656405
 2026-12-26T02:15Z,XT.COM,,MANTA,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the MANTA Network,https://xtsupport.zendesk.com/hc/en-us/articles/65792095439385
 2026-12-25T15:30Z,Bitunix,,TON,maintenance,,,Wallet Maintenance for TON Network,https://support.bitunix.com/hc/en-us/articles/65784282655769
 2026-12-25T14:33Z,KuCoin,FUEL,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Fuel Network (FUEL),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-fuel-network-fuel?lang=en_US
@@ -12,15 +13,28 @@ published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,tit
 2026-12-24T14:50Z,KuCoin,XNC,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Onyxcoin (XNC),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-onyxcoin-xnc?lang=en_US
 2026-12-24T14:40Z,MEXC,XCN,,both,,,Suspension of XCN Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-xcn-deposits-and-withdrawals-17827791540535
 2026-12-24T14:04Z,MEXC,GUN,,both,,,Suspension of GUN Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-gun-deposits-and-withdrawals-17827791540533
+2026-12-24T13:45Z,Bithumb,XCN,,both,,,Temporary Suspension of Deposits and Withdrawals for XCN,https://feed.bithumb.com/notice/1656403
+2026-12-24T13:41Z,Upbit,XCN,,both,,,Temporary Suspension of XCN Deposit/Withdrawal,https://upbit.com/service_center/notice?id=6941
+2026-12-24T09:30Z,Bithumb,CTC,,both,2026-12-28T02:00Z,,Suspension of Deposits and Withdrawals for CTC (12/28 11:00 KST): mainnet migration,https://feed.bithumb.com/notice/1656402
+2026-12-24T08:55Z,Upbit,CELO,,both,2026-12-24T15:00Z,,Temporary Suspension of CELO Deposits and Withdrawals (12/25 00:00 KST),https://upbit.com/service_center/notice?id=6940
+2026-12-24T07:42Z,Upbit,CTC,,both,,,Notice on Suspension of Creditcoin (CTC) Deposits and Withdrawals Due to Name Change and Network Migration (Update on Name Change),https://upbit.com/service_center/notice?id=6939
+2026-12-24T07:09Z,Upbit,SCR,,both,,,Temporary Suspension of Scroll (SCR) Deposit/Withdrawal Services Due to Network Migration,https://upbit.com/service_center/notice?id=6938
 2026-12-24T01:01Z,Binance,BTC,,maintenance,2026-12-24,,Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-24,https://www.binance.com/en/support/announcement/detail/41356c29028545c2ae9d14d1a806e608
 2026-12-23T13:34Z,XT.COM,,CTM,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the CTM Network,https://xtsupport.zendesk.com/hc/en-us/articles/65718354523033
 2026-12-23T10:12Z,KuCoin,HEI,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Heima (HEI),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-heima-hei?lang=en_US
+2026-12-23T06:30Z,Bithumb,MANTRA,,withdrawals,,2026-12-24T06:39Z,Temporary Suspension of Withdrawals for MANTRA,https://feed.bithumb.com/notice/1656382
+2026-12-23T05:30Z,Upbit,ALLO,,both,2026-12-23T15:00Z,,Temporary Suspension of ALLO Deposits and Withdrawals (12/24 00:00 KST),https://upbit.com/service_center/notice?id=6928
+2026-12-23T05:28Z,Upbit,MANTRA,,withdrawals,2026-12-24T00:00Z,,Temporary Suspension of MANTRA Withdrawals (12/24 09:00 KST),https://upbit.com/service_center/notice?id=6927
 2026-12-23T04:44Z,XT.COM,,SUI,both,,2026-12-23T12:39Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the SUI Network,https://xtsupport.zendesk.com/hc/en-us/articles/65699999772697
 2026-12-23T04:09Z,MEXC,CTM,,both,,,Suspension of CTM Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-ctm-deposits-and-withdrawals-17827791540491
 2026-12-23T03:22Z,XT.COM,,PEAQ,withdrawals,,,XT Announcement on the Suspension of Withdrawal Services for the PEAQ and CHZ2 Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65696857922713
 2026-12-23T03:22Z,XT.COM,,CHZ2,withdrawals,,2026-12-23T10:09Z,XT Announcement on the Suspension of Withdrawal Services for the PEAQ and CHZ2 Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65696857922713
+2026-12-23T03:00Z,Bithumb,,Neo N3,both,2026-12-24T09:00Z,,Temporary Suspension of Deposits and Withdrawals for 2 Assets on the Neo N3 Network (12/24 18:00 KST),https://feed.bithumb.com/notice/1656381
+2026-12-23T02:30Z,Bithumb,ALLO,,both,,2026-12-24T06:29Z,Temporary Suspension of Deposits and Withdrawals for ALLO,https://feed.bithumb.com/notice/1656380
 2026-12-23T02:08Z,XT.COM,,XT_XSC,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the XT_XSC Network,https://xtsupport.zendesk.com/hc/en-us/articles/65694026314009
 2026-12-23T01:28Z,KuCoin,F,,deposits,,,KuCoin Has Temporarily Closed the Deposit Service of SynFutures (F),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-service-of-synfutures-f?lang=en_US
+2026-12-23T01:15Z,Bithumb,,CHZ,both,,2026-12-24T07:10Z,Temporary Suspension of Deposits and Withdrawals for 2 Assets on the CHZ Network,https://feed.bithumb.com/notice/1656370
+2026-12-23T00:31Z,Upbit,,Chiliz,both,,2026-12-24T06:20Z,Temporary Suspension of Chiliz Chain Network Digital Assets Deposits and Withdrawals,https://upbit.com/service_center/notice?id=6925
 2026-12-22T21:41Z,MEXC,CHZ2,,both,,,Suspension of Deposits and Withdrawals on Chiliz Chain (CHZ2) Network,https://www.mexc.com/announcements/article/suspension-of-deposits-and-withdrawals-on-chiliz-chain-chz2-network-17827791540488
 2026-12-22T10:39Z,MEXC,GEOD,Polygon,both,,,Suspension of GEOD Deposits and Withdrawals on Polygon Network,https://www.mexc.com/announcements/article/suspension-of-geod-deposits-and-withdrawals-on-polygon-network-17827791540484
 2026-12-22T08:45Z,XT.COM,,STX,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the STX Network,https://xtsupport.zendesk.com/hc/en-us/articles/65670996816281
@@ -29,6 +43,7 @@ published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,tit
 2026-12-21T13:39Z,XT.COM,,KAT,withdrawals,,2026-12-21T14:00Z,XT Announcement on the Suspension of Withdrawal Services for the KAT Network,https://xtsupport.zendesk.com/hc/en-us/articles/65638673482521
 2026-12-21T08:18Z,XT.COM,,INI,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the INI Network,https://xtsupport.zendesk.com/hc/en-us/articles/65628392327193
 2026-12-21T07:23Z,MEXC,GALA,,both,,,Suspension of GALA Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-gala-deposits-and-withdrawals-17827791540463
+2026-12-21T07:05Z,Upbit,VERONA,,both,,2026-12-23T09:35Z,Temporary Suspension of VERONA Deposits and Withdrawals,https://upbit.com/service_center/notice?id=6920
 2026-12-19T07:24Z,XT.COM,,PEAQ,both,,2026-12-21T03:41Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the PEAQ Network,https://xtsupport.zendesk.com/hc/en-us/articles/65565847918745
 2026-12-19T00:57Z,XT.COM,,INI,both,,2026-12-19T07:22Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the DYDX and INI Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65556119004825
 2026-12-19T00:57Z,XT.COM,,DYDX,both,,2026-12-19T07:22Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the DYDX and INI Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65556119004825
