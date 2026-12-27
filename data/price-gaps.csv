@@ -6,10 +6,10 @@ day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct
 2026-12-27,TAC,KuCoin,0.000317,0.0005725000000000001,2,-44.6,the exchange's own data
 2026-12-27,GUN,KuCoin,0.0006402,0.0011129999999999998,4,-42.5,the exchange's own data
 2026-12-27,HEI,KuCoin,0.0047,0.00785,2,-40.1,the exchange's own data
+2026-12-27,BLUAI,Gate,0.009125,0.006768,3,34.8,the exchange's own data
 2026-12-27,FUEL,Bitget,0.0004867,0.0007438,3,-34.6,the exchange's own data
 2026-12-27,FUEL,Gate,0.0004861,0.0007438,3,-34.6,the exchange's own data
 2026-12-27,LAT,KuCoin,5.8e-05,8.85e-05,3,-34.5,the exchange's own data
-2026-12-27,BLUAI,Gate,0.009348,0.007033,3,32.9,the exchange's own data
 2026-12-27,INIT,Bitget,0.29388,0.230135,2,27.7,the exchange's own data
 2026-12-27,INIT,KuCoin,0.17,0.23398000000000002,2,-27.3,the exchange's own data
 2026-12-27,WAVES,KuCoin,0.0851,0.067485,2,26.1,the exchange's own data
@@ -26,6 +26,7 @@ day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct
 2026-12-27,HEI,Gate,0.007892,0.00741,2,6.5,the exchange's own data
 2026-12-27,TEL,KuCoin,0.001299,0.0012225,2,6.3,the exchange's own data
 2026-12-27,OSMO,KuCoin,0.0242,0.023,4,5.2,the exchange's own data
+2026-12-27,PAAL,Gate,0.002555,0.0026769999999999997,2,-4.6,the exchange's own data
 2026-12-27,LAT,Bitget,7.86e-05,7.515000000000001e-05,2,4.6,the exchange's own data
 2026-12-27,TLOS,KuCoin,0.006456,0.006729,3,-4.1,the exchange's own data
-2026-12-27,PAAL,Gate,0.002781,0.0028795,2,-3.4,the exchange's own data
+2026-12-27,KLV,Bitget,0.0003322,0.0003209,2,3.5,the exchange's own data
