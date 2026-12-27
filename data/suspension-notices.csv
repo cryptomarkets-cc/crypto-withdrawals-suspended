@@ -1,6 +1,6 @@
 published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,title,notice
 2026-12-26T02:24Z,Bithumb,MANTA,,both,,,Temporary Suspension of Deposits and Withdrawals for MANTA,https://feed.bithumb.com/notice/1656405
-2026-12-26T02:15Z,XT.COM,,MANTA,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the MANTA Network,https://xtsupport.zendesk.com/hc/en-us/articles/65792095439385
+2026-12-26T02:15Z,XT.COM,,MANTA,both,,2026-12-27T10:05Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the MANTA Network,https://xtsupport.zendesk.com/hc/en-us/articles/65792095439385
 2026-12-25T15:30Z,Bitunix,,TON,maintenance,,,Wallet Maintenance for TON Network,https://support.bitunix.com/hc/en-us/articles/65784282655769
 2026-12-25T14:33Z,KuCoin,FUEL,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Fuel Network (FUEL),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-fuel-network-fuel?lang=en_US
 2026-12-25T09:37Z,KuCoin,GNOT,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Gnoland (GNOT),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-gnoland-gnot?lang=en_US
@@ -29,7 +29,7 @@ published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,tit
 2026-12-23T04:09Z,MEXC,CTM,,both,,,Suspension of CTM Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-ctm-deposits-and-withdrawals-17827791540491
 2026-12-23T03:22Z,XT.COM,,PEAQ,withdrawals,,,XT Announcement on the Suspension of Withdrawal Services for the PEAQ and CHZ2 Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65696857922713
 2026-12-23T03:22Z,XT.COM,,CHZ2,withdrawals,,2026-12-23T10:09Z,XT Announcement on the Suspension of Withdrawal Services for the PEAQ and CHZ2 Networks,https://xtsupport.zendesk.com/hc/en-us/articles/65696857922713
-2026-12-23T03:00Z,Bithumb,,Neo N3,both,2026-12-24T09:00Z,,Temporary Suspension of Deposits and Withdrawals for 2 Assets on the Neo N3 Network (12/24 18:00 KST),https://feed.bithumb.com/notice/1656381
+2026-12-23T03:00Z,Bithumb,,Neo N3,both,,2026-12-27T09:20Z,Temporary Suspension of Deposits and Withdrawals for 2 Assets on the Neo N3 Network (12/24 18:00 KST),https://feed.bithumb.com/notice/1656381
 2026-12-23T02:30Z,Bithumb,ALLO,,both,,2026-12-24T06:29Z,Temporary Suspension of Deposits and Withdrawals for ALLO,https://feed.bithumb.com/notice/1656380
 2026-12-23T02:08Z,XT.COM,,XT_XSC,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the XT_XSC Network,https://xtsupport.zendesk.com/hc/en-us/articles/65694026314009
 2026-12-23T01:28Z,KuCoin,F,,deposits,,,KuCoin Has Temporarily Closed the Deposit Service of SynFutures (F),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-service-of-synfutures-f?lang=en_US
