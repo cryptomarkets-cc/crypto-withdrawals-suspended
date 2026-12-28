@@ -177,6 +177,7 @@ def readme(d: dict) -> str:
             "- [crypto-delistings](https://github.com/cryptomarkets-cc/crypto-delistings): which coins exchanges are removing, and until when they can be withdrawn",
             "- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now",
             "- [kucoin-mexc-transfer-rules](https://github.com/cryptomarkets-cc/kucoin-mexc-transfer-rules): which exchanges accept, hold or refuse transfers from KuCoin (EU ban) and MEXC (US order)",
+            "- [korea-blocked-crypto-exchanges](https://github.com/cryptomarkets-cc/korea-blocked-crypto-exchanges): platforms Upbit and Bithumb may not deal with, and the exchanges they transfer to",
             "- [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the withdrawals of your coin every morning",
             f"- Waiting for a coin to open? [Pick it on the exchange's page]({SITE}/exchanges/withdrawals/kucoin) and get a free message when it does, in the browser or by e-mail",
             f"- [Free alerts]({SITE}/alerts) about your exchanges by e-mail or in the browser", "",
