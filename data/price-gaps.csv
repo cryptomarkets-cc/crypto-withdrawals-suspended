@@ -1,13 +1,13 @@
 day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct,closed_by
-2026-12-28,RAVE,Gate,0.14,0.0548,3,155.5,the exchange's own data
-2026-12-28,SIREN,Gate,0.01896,0.009604999999999999,2,97.4,the exchange's own data
+2026-12-28,RAVE,Gate,0.1379,0.0527,3,161.7,the exchange's own data
+2026-12-28,SIREN,Gate,0.01899,0.009035,2,110.2,the exchange's own data
 2026-12-28,LAT,Gate,0.0001293,8.09e-05,3,59.8,the exchange's own data
 2026-12-28,TAC,KuCoin,0.000313,0.0005585,2,-44,the exchange's own data
+2026-12-28,LAT,KuCoin,5.7e-05,0.0001005,3,-43.3,the exchange's own data
 2026-12-28,FUEL,KuCoin,0.000689,0.0004836,3,42.5,the exchange's own data
 2026-12-28,GUN,KuCoin,0.000673,0.001071,4,-37.2,the exchange's own data
-2026-12-28,BLUAI,Gate,0.008917,0.00671,3,32.9,the exchange's own data
-2026-12-28,WAVES,KuCoin,0.08305,0.06325,2,31.3,the exchange's own data
-2026-12-28,LAT,KuCoin,6.3e-05,9e-05,3,-30,the exchange's own data
+2026-12-28,WAVES,KuCoin,0.08226,0.061200000000000004,2,34.4,the exchange's own data
+2026-12-28,BLUAI,Gate,0.00897,0.006716,3,33.6,the exchange's own data
 2026-12-28,INIT,KuCoin,0.166025,0.23177,2,-28.4,the exchange's own data
 2026-12-28,FUEL,Bitget,0.0004844,0.000645,3,-24.9,the exchange's own data
 2026-12-28,FUEL,Gate,0.0004846,0.000645,3,-24.9,the exchange's own data
@@ -25,8 +25,8 @@ day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct
 2026-12-28,ZIL,MEXC,0.00115,0.001104,3,4.2,"notice, no resume notice yet"
 2026-12-28,TLOS,KuCoin,0.006459,0.006719,3,-3.9,the exchange's own data
 2026-12-28,PAAL,Gate,0.002322,0.002412,2,-3.7,the exchange's own data
+2026-12-28,NES,Gate,0.05629,0.05845,2,-3.7,the exchange's own data
 2026-12-28,JELLYJELLY,KuCoin,0.02716,0.026180000000000002,2,3.7,the exchange's own data
-2026-12-28,NES,Gate,0.05796,0.06003,2,-3.4,the exchange's own data
 2026-12-28,LUMIA,KuCoin,0.0326,0.0316,3,3.2,the exchange's own data
 2026-12-27,RAVE,Gate,0.14999,0.05796,2,158.8,the exchange's own data
 2026-12-27,FUEL,KuCoin,0.001083,0.0004874,3,122.2,the exchange's own data
