@@ -1,32 +1,32 @@
 # Crypto deposits and withdrawals suspended right now, by exchange
 
-As of Dec 28, 2026, 07:47 UTC, 139 coins are closed for withdrawal or deposit on Bitget, KuCoin, Bithumb, Gate, XT.COM, Bitfinex, WhiteBIT and Bitvavo, by the exchanges' own data. Withdrawals are closed for 36 on XT.COM, 17 on Gate, 14 on KuCoin, 11 on Bitget, 11 on WhiteBIT, 7 on Bitvavo, 4 on Bithumb and 3 on Bitfinex. Closed on more than one of them: GALA, INIT, XCN, GUN, KLV, NEO, ZIL and LAT.
+As of Dec 28, 2026, 09:33 UTC, 140 coins are closed for withdrawal or deposit on Bitget, KuCoin, Bithumb, Gate, XT.COM, Bitfinex, WhiteBIT and Bitvavo, by the exchanges' own data. Withdrawals are closed for 36 on XT.COM, 17 on Gate, 16 on KuCoin, 11 on Bitget, 11 on WhiteBIT, 8 on Bitvavo, 4 on Bithumb and 3 on Bitfinex. Closed on more than one of them: GALA, INIT, XCN, GUN, KLV, NEO, ZIL and LAT.
 
 On their own status pages: Kraken: Gno.land (GNOT) Funding Delays (since Dec 26, 2026); Kraken: Onyx (XCN) deposits degraded performance (since Dec 24, 2026); Kraken: Brazilian Real (BRL), Mexican Peso (MXN) and Argentine Peso (ARS) Funding Issues (since Dec 23, 2026); Kraken: TAC (TAC) - The Open Network Funding Delays (since Dec 21, 2026); Kraken: Gala Games (GALA) Funding Delays (since Dec 18, 2026); Kraken: Stablr USD (USDR) and Stablr Euro (EURR) Funding Methods Halted (since May 24, 2026).
 
-Other exchanges say it in notices: 68 suspension notices of the last 30 days have no resume notice yet. The newest: MANTA (Bithumb, Dec 26, 2026); TON network (Bitunix, Dec 25, 2026); FUEL (KuCoin, Dec 25, 2026); GNOT (KuCoin, Dec 25, 2026); VERITY (KuCoin, Dec 25, 2026); GALA (Bitrue, Dec 25, 2026).
+Other exchanges say it in notices: 69 suspension notices of the last 30 days have no resume notice yet. The newest: CTC (KuCoin, Dec 28, 2026); LUNA2 (Bithumb, Dec 28, 2026); MANTA (Bithumb, Dec 26, 2026); TON network (Bitunix, Dec 25, 2026); FUEL (KuCoin, Dec 25, 2026); GNOT (KuCoin, Dec 25, 2026).
 
 No exchange-wide stop is counted here, only coins and networks. Is a whole exchange down? See [exchange status](https://cryptomarkets.cc/exchanges/status). The same list live, refreshed every 15 minutes: [cryptomarkets.cc/notices/wallets/now](https://cryptomarkets.cc/notices/wallets/now).
 
-The price has come apart most where a wallet is closed: RAVE on Gate, 161.7% above the other exchanges; SIREN on Gate, 110.2% above the other exchanges; LAT on KuCoin, 43.3% below the other exchanges; TAC on KuCoin, 42.2% below the other exchanges; FUEL on KuCoin, 38.9% above the other exchanges. All of them are in the [table below](#where-the-price-has-come-apart).
+The price has come apart most where a wallet is closed: RAVE on Gate, 174.3% above the other exchanges; SIREN on Gate, 111.3% above the other exchanges; FUEL on KuCoin, 59.0% above the other exchanges; TAC on KuCoin, 43.9% below the other exchanges; LAT on Gate, 41.1% above the other exchanges. All of them are in the [table below](#where-the-price-has-come-apart).
 
 ## By exchange
 
 | Exchange | Withdrawals closed | Deposits closed | How it is known |
 |---|---|---|---|
-| [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | GALA, XCN, NEO, ZIL, WAVES, DYM, GMT, HIVE, KDA, PEAQ, RUNE, USTBL, AI, BLESS and 22 more | GALA, XCN, ZIL, WAVES, DAG, JELLYJELLY, KOR, DYM, HIVE, KDA, PEAQ, RUNE, USTBL, AIO and 24 more | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | GALA, INIT, GUN, KLV, LAT, FUEL, KDA, RUNE, STEEM, HEI, KYO, ERA, GEOD, HONEY and 3 more | GALA, INIT, XCN, GUN, KLV, LAT, FUEL, DAG, JELLYJELLY, KOR, NES, TLOS, KDA, ARTFI and 26 more | its own open data, Dec 28, 2026, 07:47 UTC |
-| [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | GALA, INIT, GUN, KLV, ZIL, WAVES, ILY, LUMIA, TAC, ARTFI, NIBI, PNUT, SENT, SUPRA | GALA, INIT, XCN, GUN, KLV, ZIL, LAT, WAVES, FUEL, DAG, JELLYJELLY, KOR, NES, TLOS and 29 more | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | GALA, INIT, GUN, KLV, LAT, GMT, HIVE, ILY, METIS, PEAQ, TAC | GALA, INIT, GUN, KLV, LAT, FUEL, NES, TLOS, ILY, METIS, PEAQ, TAC, A8, RAVE and 9 more | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Bithumb](https://cryptomarkets.cc/exchanges/withdrawals/bithumb) | INIT, XCN, MANTA, CTC | INIT, XCN, WAVES, MANTA, ACE, A8, PUMPBTC, PYR, CTC, 0G, ACH, AHT, APE, CVC and 5 more | its own open data, Dec 28, 2026, 07:47 UTC |
-| [WhiteBIT](https://cryptomarkets.cc/exchanges/withdrawals/whitebit) | GALA, NEO, DYM, MANTA, METIS, STEEM, ACE, BABY, HAI, MWC, XEC | GALA, NEO, DYM, MANTA, ACE, BABY, HAI, MWC, XEC | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Bitvavo](https://cryptomarkets.cc/exchanges/withdrawals/bitvavo) | GALA, INIT, NEO, ZIL, LUMIA, ARK, GAS | GALA, INIT, NEO, ZIL, LUMIA, ARK, GAS, XTEN | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Bitfinex](https://cryptomarkets.cc/exchanges/withdrawals/bitfinex) | USTBL, DOGE, ZEC | USTBL, DOGE, ZEC | its own open data, Dec 28, 2026, 07:47 UTC |
-| [Bitstamp](https://cryptomarkets.cc/exchanges/withdrawals/bitstamp) | none | none | its own open data, Dec 28, 2026, 07:47 UTC |
+| [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | GALA, XCN, NEO, ZIL, WAVES, DYM, GMT, HIVE, KDA, PEAQ, RUNE, USTBL, AI, BLESS and 22 more | GALA, XCN, ZIL, MANTA, WAVES, DAG, JELLYJELLY, KOR, DYM, HIVE, KDA, PEAQ, USTBL, AIO and 25 more | its own open data, Dec 28, 2026, 09:33 UTC |
+| [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | GALA, INIT, GUN, KLV, ZIL, WAVES, CTC, ILY, LUMIA, TAC, ARTFI, NIBI, PNUT, SCR and 2 more | GALA, INIT, XCN, GUN, KLV, ZIL, LAT, WAVES, FUEL, DAG, JELLYJELLY, KOR, NES, TLOS and 31 more | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | GALA, INIT, GUN, KLV, LAT, FUEL, KDA, RUNE, STEEM, HEI, KYO, ERA, GEOD, HONEY and 3 more | GALA, INIT, XCN, GUN, KLV, LAT, FUEL, DAG, JELLYJELLY, KOR, NES, TLOS, KDA, ARTFI and 26 more | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | GALA, INIT, GUN, KLV, LAT, GMT, HIVE, ILY, METIS, PEAQ, TAC | GALA, INIT, GUN, KLV, LAT, FUEL, NES, TLOS, ILY, METIS, PEAQ, TAC, A8, RAVE and 8 more | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Bithumb](https://cryptomarkets.cc/exchanges/withdrawals/bithumb) | INIT, XCN, MANTA, CTC | INIT, XCN, MANTA, WAVES, CTC, ACE, A8, PUMPBTC, PYR, 0G, ACH, AHT, APE, CVC and 5 more | its own open data, Dec 28, 2026, 09:33 UTC |
+| [WhiteBIT](https://cryptomarkets.cc/exchanges/withdrawals/whitebit) | GALA, NEO, MANTA, DYM, METIS, STEEM, ACE, BABY, HAI, MWC, XEC | GALA, NEO, MANTA, DYM, ACE, BABY, HAI, MWC, XEC | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Bitvavo](https://cryptomarkets.cc/exchanges/withdrawals/bitvavo) | GALA, INIT, NEO, ZIL, LUMIA, ARK, GAS, LINEA | GALA, INIT, NEO, ZIL, LUMIA, ARK, GAS, LINEA | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Bitfinex](https://cryptomarkets.cc/exchanges/withdrawals/bitfinex) | USTBL, DOGE, ZEC | USTBL, DOGE, ZEC | its own open data, Dec 28, 2026, 09:33 UTC |
+| [Bitstamp](https://cryptomarkets.cc/exchanges/withdrawals/bitstamp) | none | none | its own open data, Dec 28, 2026, 09:33 UTC |
 | Bitunix | TON network | TON network | 1 notice without a word of reopening, the newest Dec 25, 2026 |
 | [Bitrue](https://cryptomarkets.cc/exchanges/withdrawals/bitrue) | GALA | GALA | 1 notice without a word of reopening, the newest Dec 25, 2026 |
 | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | GNOT, QUBIC, XCN, GUN, CTM, CHZ2, GEOD on Polygon, GALA, SUPRA, METIS, INIT, ZIL, CFX, HIVE and 5 more | GNOT, QUBIC, XCN, GUN, CTM, CHZ2, GEOD on Polygon, GALA, SUPRA, TLOS, METIS, INIT, ZIL, CFX and 8 more | 22 notices without a word of reopening, the newest Dec 25, 2026 |
-| [Upbit](https://cryptomarkets.cc/exchanges/withdrawals/upbit) | XCN, CELO, CTC, SCR | XCN, CELO, CTC, SCR | 4 notices without a word of reopening, the newest Dec 24, 2026 |
+| [Upbit](https://cryptomarkets.cc/exchanges/withdrawals/upbit) | CELO, CTC, SCR | CELO, CTC, SCR | 3 notices without a word of reopening, the newest Dec 24, 2026 |
 | HashKey | CFX, Polygon network | CFX, Polygon network | 2 notices without a word of reopening, the newest Dec 14, 2026 |
 | [Bybit](https://cryptomarkets.cc/exchanges/withdrawals/bybit) | NEAR, GRAM | NEAR, GRAM | 2 notices without a word of reopening, the newest Dec 7, 2026 |
 
@@ -36,31 +36,30 @@ Prices on exchanges that have closed the coin's deposits or withdrawals, beside 
 
 | Coin | Exchange | Price there | Median of the others | Difference | Closed, as known from |
 |---|---|---|---|---|---|
-| [RAVE](https://cryptomarkets.cc/markets/rave) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.1379 | $0.0527 on 3 | 161.7% above | its own open data |
-| [SIREN](https://cryptomarkets.cc/markets/siren) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.01899 | $0.009035 on 2 | 110.2% above | its own open data |
-| [LAT](https://cryptomarkets.cc/markets/lat) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000057 | $0.0001005 on 3 | 43.3% below | its own open data |
-| [TAC](https://cryptomarkets.cc/markets/tac) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000309 | $0.000535 on 2 | 42.2% below | its own open data |
-| [FUEL](https://cryptomarkets.cc/markets/fuel) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.00067 | $0.0004824 on 3 | 38.9% above | its own open data |
-| [WAVES](https://cryptomarkets.cc/markets/waves) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.08226 | $0.0612 on 2 | 34.4% above | its own open data |
-| [GUN](https://cryptomarkets.cc/markets/gun) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000673 | $0.001021 on 4 | 34.1% below | its own open data |
-| [BLUAI](https://cryptomarkets.cc/markets/bluai) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.00897 | $0.006716 on 3 | 33.6% above | its own open data |
-| [INIT](https://cryptomarkets.cc/markets/init) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.169212 | $0.231775 on 2 | 27.0% below | its own open data |
-| [FUEL](https://cryptomarkets.cc/markets/fuel) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.0004817 | $0.0006405 on 3 | 24.8% below | its own open data |
-| [FUEL](https://cryptomarkets.cc/markets/fuel) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.0004824 | $0.0006405 on 3 | 24.7% below | its own open data |
-| [INIT](https://cryptomarkets.cc/markets/init) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.25717 | $0.231775 on 2 | 11.0% above | its own open data |
-| [KLV](https://cryptomarkets.cc/markets/klv) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.00031 | $0.00033745 on 2 | 8.1% below | its own open data |
-| [KLV](https://cryptomarkets.cc/markets/klv) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.0003442 | $0.00032035 on 2 | 7.4% above | its notice |
-| [GALA](https://cryptomarkets.cc/markets/gala) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.000769 | $0.000822 on 3 | 6.4% below | its notice |
-| [SUPRA](https://cryptomarkets.cc/markets/supra) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000084 | $0.00008971 on 2 | 6.4% below | its own open data |
-| [INIT](https://cryptomarkets.cc/markets/init) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.24439 | $0.231775 on 2 | 5.4% above | its notice |
-| [ZIL](https://cryptomarkets.cc/markets/zil) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.001142 | $0.001086 on 3 | 5.2% above | its own open data |
-| [OSMO](https://cryptomarkets.cc/markets/osmo) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.0231 | $0.022072 on 4 | 4.7% above | its own open data |
-| [EVAA](https://cryptomarkets.cc/markets/evaa) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.4408 | $0.4228 on 3 | 4.3% above | its own open data |
-| [NES](https://cryptomarkets.cc/markets/nes) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.05629 | $0.05845 on 2 | 3.7% below | its own open data |
-| [INIT](https://cryptomarkets.cc/markets/init) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.24009 | $0.231775 on 2 | 3.6% above | its own open data |
-| [LUMIA](https://cryptomarkets.cc/markets/lumia) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.0323 | $0.0313 on 3 | 3.2% above | its own open data |
-| [PAAL](https://cryptomarkets.cc/markets/paal) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.002274 | $0.002347 on 2 | 3.1% below | its own open data |
-| [TLOS](https://cryptomarkets.cc/markets/tlos) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.00646 | $0.006661 on 3 | 3.0% below | its own open data |
+| [RAVE](https://cryptomarkets.cc/markets/rave) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.147 | $0.0536 on 3 | 174.3% above | its own open data |
+| [SIREN](https://cryptomarkets.cc/markets/siren) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.01893 | $0.00896 on 2 | 111.3% above | its own open data |
+| [FUEL](https://cryptomarkets.cc/markets/fuel) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000768 | $0.0004829 on 3 | 59.0% above | its own open data |
+| [TAC](https://cryptomarkets.cc/markets/tac) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000301 | $0.0005365 on 2 | 43.9% below | its own open data |
+| [LAT](https://cryptomarkets.cc/markets/lat) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.000115 | $0.0000815 on 3 | 41.1% above | its own open data |
+| [LAT](https://cryptomarkets.cc/markets/lat) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000065 | $0.0001031 on 3 | 37.0% below | its own open data |
+| [GUN](https://cryptomarkets.cc/markets/gun) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.0006801 | $0.0010315 on 4 | 34.1% below | its own open data |
+| [WAVES](https://cryptomarkets.cc/markets/waves) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.08226 | $0.06245 on 2 | 31.7% above | its own open data |
+| [BLUAI](https://cryptomarkets.cc/markets/bluai) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.00897 | $0.006879 on 3 | 30.4% above | its own open data |
+| [INIT](https://cryptomarkets.cc/markets/init) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.172121 | $0.231635 on 2 | 25.7% below | its own open data |
+| [FUEL](https://cryptomarkets.cc/markets/fuel) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.0004826 | $0.0006405 on 3 | 24.7% below | its own open data |
+| [FUEL](https://cryptomarkets.cc/markets/fuel) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.0004829 | $0.0006405 on 3 | 24.6% below | its own open data |
+| [LAT](https://cryptomarkets.cc/markets/lat) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.0000815 | $0.0001031 on 3 | 21.0% below | its own open data |
+| [ZIL](https://cryptomarkets.cc/markets/zil) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.001125 | $0.001035 on 3 | 8.7% above | its own open data |
+| [SUPRA](https://cryptomarkets.cc/markets/supra) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.000082 | $0.00008928 on 2 | 8.2% below | its own open data |
+| [KLV](https://cryptomarkets.cc/markets/klv) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.00031 | $0.00033265 on 2 | 6.8% below | its own open data |
+| [INIT](https://cryptomarkets.cc/markets/init) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.247 | $0.231635 on 2 | 6.6% above | its own open data |
+| [GALA](https://cryptomarkets.cc/markets/gala) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.000771 | $0.000821 on 3 | 6.1% below | its notice |
+| [KLV](https://cryptomarkets.cc/markets/klv) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.0003346 | $0.00032035 on 2 | 4.4% above | its notice |
+| [OSMO](https://cryptomarkets.cc/markets/osmo) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.0229 | $0.02207 on 4 | 3.8% above | its own open data |
+| [TLOS](https://cryptomarkets.cc/markets/tlos) | [KuCoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) | $0.006458 | $0.006693 on 3 | 3.5% below | its own open data |
+| [NES](https://cryptomarkets.cc/markets/nes) | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | $0.05653 | $0.05851 on 2 | 3.4% below | its own open data |
+| [ZIL](https://cryptomarkets.cc/markets/zil) | [MEXC](https://cryptomarkets.cc/exchanges/withdrawals/mexc) | $0.001068 | $0.001035 on 3 | 3.2% above | its notice |
+| [EVAA](https://cryptomarkets.cc/markets/evaa) | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | $0.4385 | $0.4251 on 3 | 3.2% above | its own open data |
 
 ## On the exchanges' status pages now
 
@@ -77,7 +76,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | Dec 3, 2026, 06:53 UTC | Bitstamp | [ApeCoin (APE) Deposits Temporarily Halted](https://stspg.io/4dwntk1079v9) | Deposits of APE (ApeCoin) are temporarily halted. |
 | Dec 19, 2026, 12:19 UTC | Crypto.com | [KuCoin deposits currently restricted](https://stspg.io/9p60smf4dxyl) |  |
 
-## Coins closed right now (139)
+## Coins closed right now (140)
 
 | Coin | Withdrawals closed on | Deposits closed on | Seen closing |
 |---|---|---|---|
@@ -89,6 +88,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [NEO](https://cryptomarkets.cc/markets/neo) | XT.COM, WhiteBIT, Bitvavo | WhiteBIT, Bitvavo | Dec 28, 2026, 02:29 UTC |
 | [ZIL](https://cryptomarkets.cc/markets/zil) | KuCoin, XT.COM, Bitvavo | KuCoin, XT.COM, Bitvavo |  |
 | [LAT](https://cryptomarkets.cc/markets/lat) | Bitget, Gate | Bitget, KuCoin, Gate |  |
+| [MANTA](https://cryptomarkets.cc/markets/manta) | Bithumb, WhiteBIT | Bithumb, XT.COM, WhiteBIT | Dec 28, 2026, 08:02 UTC |
 | [WAVES](https://cryptomarkets.cc/markets/waves) | KuCoin, XT.COM | KuCoin, Bithumb, XT.COM |  |
 | [FUEL](https://cryptomarkets.cc/markets/fuel) | Gate | Bitget, KuCoin, Gate | Dec 25, 2026, 13:43 UTC |
 | [DAG](https://cryptomarkets.cc/markets/dag) | open | KuCoin, Gate, XT.COM |  |
@@ -96,16 +96,16 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [KOR](https://cryptomarkets.cc/markets/kor) | open | KuCoin, Gate, XT.COM |  |
 | [NES](https://cryptomarkets.cc/markets/nes) | open | Bitget, KuCoin, Gate |  |
 | [TLOS](https://cryptomarkets.cc/markets/tlos) | open | Bitget, KuCoin, Gate |  |
+| [CTC](https://cryptomarkets.cc/markets/ctc) | KuCoin, Bithumb | KuCoin, Bithumb | Dec 28, 2026, 08:17 UTC |
 | [DYM](https://cryptomarkets.cc/markets/dym) | XT.COM, WhiteBIT | XT.COM, WhiteBIT |  |
 | [GMT](https://cryptomarkets.cc/markets/gmt) | Bitget, XT.COM | open | Dec 28, 2026, 06:01 UTC |
 | [HIVE](https://cryptomarkets.cc/markets/hive) | Bitget, XT.COM | XT.COM |  |
 | [ILY](https://cryptomarkets.cc/markets/ily) | Bitget, KuCoin | Bitget, KuCoin |  |
 | [KDA](https://cryptomarkets.cc/markets/kda) | Gate, XT.COM | Gate, XT.COM | Dec 28, 2026, 01:59 UTC |
 | [LUMIA](https://cryptomarkets.cc/markets/lumia) | KuCoin, Bitvavo | KuCoin, Bitvavo | Dec 25, 2026, 11:43 UTC |
-| [MANTA](https://cryptomarkets.cc/markets/manta) | Bithumb, WhiteBIT | Bithumb, WhiteBIT | Dec 26, 2026, 07:53 UTC |
 | [METIS](https://cryptomarkets.cc/markets/metis) | Bitget, WhiteBIT | Bitget | Dec 27, 2026, 10:06 UTC |
 | [PEAQ](https://cryptomarkets.cc/markets/peaq) | Bitget, XT.COM | Bitget, XT.COM | Dec 26, 2026, 17:12 UTC |
-| [RUNE](https://cryptomarkets.cc/markets/rune) | Gate, XT.COM | XT.COM |  |
+| [RUNE](https://cryptomarkets.cc/markets/rune) | Gate, XT.COM | open |  |
 | [STEEM](https://cryptomarkets.cc/markets/steem) | Gate, WhiteBIT | open | Dec 27, 2026, 00:01 UTC |
 | [TAC](https://cryptomarkets.cc/markets/tac) | Bitget, KuCoin | Bitget, KuCoin |  |
 | [USTBL](https://cryptomarkets.cc/markets/ustbl) | XT.COM, Bitfinex | XT.COM, Bitfinex |  |
@@ -129,7 +129,6 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [CC](https://cryptomarkets.cc/markets/cc) | XT.COM | XT.COM |  |
 | [CHR](https://cryptomarkets.cc/markets/chr) | XT.COM | XT.COM |  |
 | [CLO](https://cryptomarkets.cc/markets/clo) | XT.COM | XT.COM |  |
-| [CTC](https://cryptomarkets.cc/markets/ctc) | Bithumb | Bithumb | Dec 28, 2026, 02:14 UTC |
 | [CTM](https://cryptomarkets.cc/markets/ctm) | XT.COM | XT.COM |  |
 | [DOGE](https://cryptomarkets.cc/markets/doge) | Bitfinex | Bitfinex |  |
 | [ERA](https://cryptomarkets.cc/markets/era) | Gate | open |  |
@@ -140,6 +139,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [GEOD](https://cryptomarkets.cc/markets/geod) | Gate | Gate | Dec 26, 2026, 08:09 UTC |
 | [HAI](https://cryptomarkets.cc/markets/hai) | WhiteBIT | WhiteBIT |  |
 | [HONEY](https://cryptomarkets.cc/markets/honey) | Gate | Gate |  |
+| [LINEA](https://cryptomarkets.cc/markets/linea) | Bitvavo | Bitvavo | Dec 28, 2026, 09:18 UTC |
 | [LPT](https://cryptomarkets.cc/markets/lpt) | XT.COM | open | Dec 28, 2026, 00:43 UTC |
 | [LUNC](https://cryptomarkets.cc/markets/lunc) | XT.COM | XT.COM | Dec 27, 2026, 07:50 UTC |
 | [MEGA](https://cryptomarkets.cc/markets/mega) | XT.COM | XT.COM |  |
@@ -152,6 +152,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [QUBIC](https://cryptomarkets.cc/markets/qubic) | XT.COM | XT.COM |  |
 | [RESOLV](https://cryptomarkets.cc/markets/resolv) | XT.COM | XT.COM |  |
 | [SATS](https://cryptomarkets.cc/markets/sats) | XT.COM | open | Dec 28, 2026, 07:47 UTC |
+| [SCR](https://cryptomarkets.cc/markets/scr) | KuCoin | KuCoin | Dec 28, 2026, 08:17 UTC |
 | [SCRT](https://cryptomarkets.cc/markets/scrt) | Gate | Gate |  |
 | [SENT](https://cryptomarkets.cc/markets/sent) | KuCoin | open |  |
 | [SNEK](https://cryptomarkets.cc/markets/snek) | XT.COM | open |  |
@@ -181,6 +182,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [BDX](https://cryptomarkets.cc/markets/bdx) | open | Gate |  |
 | [BLUAI](https://cryptomarkets.cc/markets/bluai) | open | Gate |  |
 | [CVC](https://cryptomarkets.cc/markets/cvc) | open | Bithumb |  |
+| [DENT](https://cryptomarkets.cc/markets/dent) | open | XT.COM | Dec 28, 2026, 08:32 UTC |
 | [DIN](https://cryptomarkets.cc/markets/din) | open | Gate |  |
 | [DRIFT](https://cryptomarkets.cc/markets/drift) | open | XT.COM |  |
 | [DRV](https://cryptomarkets.cc/markets/drv) | open | XT.COM |  |
@@ -196,7 +198,6 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [KAVA](https://cryptomarkets.cc/markets/kava) | open | Bithumb |  |
 | [LIT](https://cryptomarkets.cc/markets/lit) | open | XT.COM |  |
 | [MAPO](https://cryptomarkets.cc/markets/mapo) | open | Bithumb |  |
-| [NESS](https://cryptomarkets.cc/markets/ness) | open | Bitget |  |
 | [NODE](https://cryptomarkets.cc/markets/node) | open | KuCoin |  |
 | [OBT](https://cryptomarkets.cc/markets/obt) | open | Gate |  |
 | [OSMO](https://cryptomarkets.cc/markets/osmo) | open | KuCoin |  |
@@ -218,13 +219,15 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | [XDB](https://cryptomarkets.cc/markets/xdb) | open | KuCoin |  |
 | [XMN](https://cryptomarkets.cc/markets/xmn) | open | KuCoin |  |
 | [XPRT](https://cryptomarkets.cc/markets/xprt) | open | KuCoin |  |
-| [XTEN](https://cryptomarkets.cc/markets/xten) | open | Bitvavo | Dec 26, 2026, 23:15 UTC |
 | [ZPAY](https://cryptomarkets.cc/markets/zpay) | open | KuCoin |  |
 
 ## Open again lately, by the exchanges' own data
 
 | Open since | Exchange | Coin | What opened | Closed since |
 |---|---|---|---|---|
+| Dec 28, 2026, 09:03 UTC | [Bitvavo](https://cryptomarkets.cc/exchanges/withdrawals/bitvavo) | [XTEN](https://cryptomarkets.cc/markets/xten) | deposits | Dec 26, 2026, 23:15 UTC |
+| Dec 28, 2026, 08:17 UTC | [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | [RUNE](https://cryptomarkets.cc/markets/rune) | deposits | before Dec 25, 2026 |
+| Dec 28, 2026, 08:17 UTC | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | [NESS](https://cryptomarkets.cc/markets/ness) | deposits | before Dec 25, 2026 |
 | Dec 28, 2026, 07:01 UTC | [Bitget](https://cryptomarkets.cc/exchanges/withdrawals/bitget) | [ME](https://cryptomarkets.cc/markets/me) | withdrawals | Dec 26, 2026, 03:52 UTC |
 | Dec 28, 2026, 06:46 UTC | [Gate](https://cryptomarkets.cc/exchanges/withdrawals/gate) | [SUPRA](https://cryptomarkets.cc/markets/supra) | deposits and withdrawals | before Dec 25, 2026 |
 | Dec 28, 2026, 06:31 UTC | [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | [FET](https://cryptomarkets.cc/markets/fet) | withdrawals | before Dec 25, 2026 |
@@ -254,10 +257,12 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | Dec 27, 2026, 05:49 UTC | [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | [CRETA](https://cryptomarkets.cc/markets/creta) | deposits and withdrawals | Dec 27, 2026, 03:48 UTC |
 | Dec 27, 2026, 05:49 UTC | [XT.COM](https://cryptomarkets.cc/exchanges/withdrawals/xt) | [APEPE](https://cryptomarkets.cc/markets/apepe) | deposits and withdrawals | Dec 27, 2026, 03:48 UTC |
 
-## Suspension notices without a resume notice (68)
+## Suspension notices without a resume notice (69)
 
 | Announced | Exchange | Coin or network | Closed | Exchange's notice |
 |---|---|---|---|---|
+| Dec 28, 2026, 08:55 UTC | KuCoin | CTC | deposits and withdrawals | [KuCoin Has Temporarily Closed the Deposit and Withdrawal Services of Creditcoin (CTC)](https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-and-withdrawal-services-of-creditcoin-ctc?lang=en_US) |
+| Dec 28, 2026, 08:00 UTC | Bithumb | LUNA2 | withdrawals from Dec 29, 2026 | [Temporary Suspension of Withdrawals for LUNA2 (12/29 18:00 KST)](https://feed.bithumb.com/notice/1656480) |
 | Dec 26, 2026, 02:24 UTC | Bithumb | MANTA | deposits and withdrawals | [Temporary Suspension of Deposits and Withdrawals for MANTA](https://feed.bithumb.com/notice/1656405) |
 | Dec 25, 2026, 15:30 UTC | Bitunix | TON network | wallet maintenance | [Wallet Maintenance for TON Network](https://support.bitunix.com/hc/en-us/articles/65784282655769) |
 | Dec 25, 2026, 14:33 UTC | KuCoin | FUEL | deposits | [KuCoin Has Temporarily Disabled Deposit Service of Fuel Network (FUEL)](https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-fuel-network-fuel?lang=en_US) |
@@ -271,7 +276,6 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | Dec 24, 2026, 14:40 UTC | MEXC | XCN | deposits and withdrawals | [Suspension of XCN Deposits and Withdrawals](https://www.mexc.com/announcements/article/suspension-of-xcn-deposits-and-withdrawals-17827791540535) |
 | Dec 24, 2026, 14:04 UTC | MEXC | GUN | deposits and withdrawals | [Suspension of GUN Deposits and Withdrawals](https://www.mexc.com/announcements/article/suspension-of-gun-deposits-and-withdrawals-17827791540533) |
 | Dec 24, 2026, 13:45 UTC | Bithumb | XCN | deposits and withdrawals | [Temporary Suspension of Deposits and Withdrawals for XCN](https://feed.bithumb.com/notice/1656403) |
-| Dec 24, 2026, 13:41 UTC | Upbit | XCN | deposits and withdrawals | [Temporary Suspension of XCN Deposit/Withdrawal](https://upbit.com/service_center/notice?id=6941) |
 | Dec 24, 2026, 09:30 UTC | Bithumb | CTC | deposits and withdrawals | [Suspension of Deposits and Withdrawals for CTC (12/28 11:00 KST): mainnet migration](https://feed.bithumb.com/notice/1656402) |
 | Dec 24, 2026, 08:55 UTC | Upbit | CELO | deposits and withdrawals | [Temporary Suspension of CELO Deposits and Withdrawals (12/25 00:00 KST)](https://upbit.com/service_center/notice?id=6940) |
 | Dec 24, 2026, 07:42 UTC | Upbit | CTC | deposits and withdrawals | [Notice on Suspension of Creditcoin (CTC) Deposits and Withdrawals Due to Name Change and Network Migration (Update on Name Change)](https://upbit.com/service_center/notice?id=6939) |
@@ -327,10 +331,11 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 | Dec 1, 2026, 02:30 UTC | MEXC | ZIG | deposits | [Suspension of ZIG Deposits](https://www.mexc.com/announcements/article/suspension-of-zig-deposits-17827791540022) |
 | Dec 1, 2026, 02:21 UTC | MEXC | ATOM | deposits and withdrawals | [Suspension of ATOM Deposits and Withdrawals](https://www.mexc.com/announcements/article/suspension-of-atom-deposits-and-withdrawals-17827791540021) |
 
-## Open again, last 30 days (34)
+## Open again, last 30 days (35)
 
 | Opened | Exchange | Coin or network | Closed for | Exchange's notice |
 |---|---|---|---|---|
+| Dec 28, 2026, 07:07 UTC | Upbit | XCN | 4 days | [Resumption of XCN Deposit/Withdrawal](https://upbit.com/service_center/notice?id=6941#reopened) |
 | Dec 28, 2026, 06:34 UTC | Upbit | ALLO | 5 days | [Resumption of ALLO Deposits and Withdrawals](https://upbit.com/service_center/notice?id=6928#reopened) |
 | Dec 28, 2026, 06:27 UTC | Upbit | MANTRA | 5 days | [Resumption of MANTRA Withdrawals](https://upbit.com/service_center/notice?id=6927#reopened) |
 | Dec 28, 2026, 02:39 UTC | XT.COM | BIHELIX network | 6 days | [XT Announcement on the Resumption of Withdrawal Services for the BIHELIX Network](https://xtsupport.zendesk.com/hc/en-us/articles/65846670147865) |
@@ -399,6 +404,7 @@ In the exchange's own words. Kraken and Coinbase report a closed coin or network
 - [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): which coins exchanges are listing now
 - [kucoin-mexc-transfer-rules](https://github.com/cryptomarkets-cc/kucoin-mexc-transfer-rules): which exchanges accept, hold or refuse transfers from KuCoin (EU ban) and MEXC (US order)
 - [korea-blocked-crypto-exchanges](https://github.com/cryptomarkets-cc/korea-blocked-crypto-exchanges): platforms Upbit and Bithumb may not deal with, and the exchanges they transfer to
+- [crypto-exchange-restricted-countries](https://github.com/cryptomarkets-cc/crypto-exchange-restricted-countries): which countries 41 exchanges say they do not serve, and who holds a MiCA licence in the EU
 - [crypto-alert-prompts](https://github.com/cryptomarkets-cc/crypto-alert-prompts): prompts that make ChatGPT, Claude or Gemini check the withdrawals of your coin every morning
 - Waiting for a coin to open? [Pick it on the exchange's page](https://cryptomarkets.cc/exchanges/withdrawals/kucoin) and get a free message when it does, in the browser or by e-mail
 - [Free alerts](https://cryptomarkets.cc/alerts) about your exchanges by e-mail or in the browser

@@ -1,4 +1,6 @@
 published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,title,notice
+2026-12-28T08:55Z,KuCoin,CTC,,both,,,KuCoin Has Temporarily Closed the Deposit and Withdrawal Services of Creditcoin (CTC),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-and-withdrawal-services-of-creditcoin-ctc?lang=en_US
+2026-12-28T08:00Z,Bithumb,LUNA2,,withdrawals,2026-12-29T09:00Z,,Temporary Suspension of Withdrawals for LUNA2 (12/29 18:00 KST),https://feed.bithumb.com/notice/1656480
 2026-12-26T02:24Z,Bithumb,MANTA,,both,,,Temporary Suspension of Deposits and Withdrawals for MANTA,https://feed.bithumb.com/notice/1656405
 2026-12-26T02:15Z,XT.COM,,MANTA,both,,2026-12-27T10:05Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the MANTA Network,https://xtsupport.zendesk.com/hc/en-us/articles/65792095439385
 2026-12-25T15:30Z,Bitunix,,TON,maintenance,,,Wallet Maintenance for TON Network,https://support.bitunix.com/hc/en-us/articles/65784282655769
@@ -14,7 +16,7 @@ published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,tit
 2026-12-24T14:40Z,MEXC,XCN,,both,,,Suspension of XCN Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-xcn-deposits-and-withdrawals-17827791540535
 2026-12-24T14:04Z,MEXC,GUN,,both,,,Suspension of GUN Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-gun-deposits-and-withdrawals-17827791540533
 2026-12-24T13:45Z,Bithumb,XCN,,both,,,Temporary Suspension of Deposits and Withdrawals for XCN,https://feed.bithumb.com/notice/1656403
-2026-12-24T13:41Z,Upbit,XCN,,both,,,Temporary Suspension of XCN Deposit/Withdrawal,https://upbit.com/service_center/notice?id=6941
+2026-12-24T13:41Z,Upbit,XCN,,both,,2026-12-28T07:07Z,Temporary Suspension of XCN Deposit/Withdrawal,https://upbit.com/service_center/notice?id=6941
 2026-12-24T09:30Z,Bithumb,CTC,,both,2026-12-28T02:00Z,,Suspension of Deposits and Withdrawals for CTC (12/28 11:00 KST): mainnet migration,https://feed.bithumb.com/notice/1656402
 2026-12-24T08:55Z,Upbit,CELO,,both,2026-12-24T15:00Z,,Temporary Suspension of CELO Deposits and Withdrawals (12/25 00:00 KST),https://upbit.com/service_center/notice?id=6940
 2026-12-24T07:42Z,Upbit,CTC,,both,,,Notice on Suspension of Creditcoin (CTC) Deposits and Withdrawals Due to Name Change and Network Migration (Update on Name Change),https://upbit.com/service_center/notice?id=6939
