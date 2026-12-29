@@ -1,4 +1,29 @@
 day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct,closed_by
+2026-12-29,RAVE,Gate,0.131,0.054,3,142.6,the exchange's own data
+2026-12-29,SIREN,Gate,0.01856,0.008900000000000002,2,108.5,the exchange's own data
+2026-12-29,HEI,Gate,0.007194,0.00382,2,88.3,the exchange's own data
+2026-12-29,LAT,KuCoin,6.6e-05,0.0001164,3,-43.3,the exchange's own data
+2026-12-29,TAC,KuCoin,0.000325,0.0005455,2,-40.4,the exchange's own data
+2026-12-29,LAT,Bitget,7.78e-05,0.0001164,3,-33.2,the exchange's own data
+2026-12-29,WAVES,KuCoin,0.08002,0.06035,2,32.6,the exchange's own data
+2026-12-29,GUN,KuCoin,0.0007121,0.001043,4,-31.7,the exchange's own data
+2026-12-29,OSMO,KuCoin,0.0299,0.0227895,4,31.2,the exchange's own data
+2026-12-29,FUEL,KuCoin,0.000622,0.0004799,2,29.6,the exchange's own data
+2026-12-29,INIT,KuCoin,0.162773,0.21561,2,-24.5,the exchange's own data
+2026-12-29,KLV,MEXC,0.0003841,0.0003239,2,18.6,"notice, no resume notice yet"
+2026-12-29,INIT,MEXC,0.24707,0.21561,2,14.6,"notice, no resume notice yet"
+2026-12-29,FUEL,Gate,0.0004791,0.00055135,2,-13.1,the exchange's own data
+2026-12-29,FUEL,Bitget,0.0004807,0.00055055,2,-12.7,the exchange's own data
+2026-12-29,KLV,KuCoin,0.000314,0.00035895,2,-12.5,the exchange's own data
+2026-12-29,BLUAI,Gate,0.007593,0.006814,3,11.4,the exchange's own data
+2026-12-29,INIT,Gate,0.192,0.21561,2,-11,the exchange's own data
+2026-12-29,XCN,KuCoin,0.0029615,0.002676,3,10.7,the exchange's own data
+2026-12-29,INIT,Bitget,0.19474,0.21561,2,-9.7,the exchange's own data
+2026-12-29,GALA,MEXC,0.000758,0.000822,3,-7.8,"notice, no resume notice yet"
+2026-12-29,KLV,Bitget,0.0003338,0.00034905,2,-4.4,the exchange's own data
+2026-12-29,ZIL,KuCoin,0.000922,0.000962,3,-4.2,the exchange's own data
+2026-12-29,NES,Gate,0.05824,0.060774999999999996,2,-4.2,the exchange's own data
+2026-12-29,TLOS,KuCoin,0.006399,0.006619,3,-3.3,the exchange's own data
 2026-12-28,RAVE,Gate,0.147,0.0536,3,174.3,the exchange's own data
 2026-12-28,SIREN,Gate,0.01877,0.00885,2,112.1,the exchange's own data
 2026-12-28,HEI,Gate,0.007468,0.00414,2,80.4,the exchange's own data
