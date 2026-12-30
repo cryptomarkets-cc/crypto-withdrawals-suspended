@@ -1,11 +1,12 @@
 published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,title,notice
+2026-12-30T01:33Z,XT.COM,,POLYGON,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the POLYGON Network,https://xtsupport.zendesk.com/hc/en-us/articles/65921598066073
 2026-12-29T04:36Z,Upbit,HBAR,,both,2026-12-29T15:00Z,,Temporary Suspension of HBAR Deposits and Withdrawals (12/30 00:00 KST),https://upbit.com/service_center/notice?id=6947
 2026-12-29T03:00Z,Bithumb,SCR,,withdrawals,2026-12-29T09:00Z,,Suspension of Withdrawals for SCR (12/29 18:00 KST),https://feed.bithumb.com/notice/1656483
 2026-12-28T09:28Z,Upbit,LUNA2,,withdrawals,2026-12-29T09:00Z,,Temporary Suspension of LUNA2 Withdrawals (12/29 18:00 KST),https://upbit.com/service_center/notice?id=6945
 2026-12-28T08:55Z,KuCoin,CTC,,both,,,KuCoin Has Temporarily Closed the Deposit and Withdrawal Services of Creditcoin (CTC),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-and-withdrawal-services-of-creditcoin-ctc?lang=en_US
-2026-12-28T08:30Z,Bithumb,HBAR,,both,2026-12-29T10:00Z,,Temporary Suspension of Deposits and Withdrawals for HBAR (12/29 19:00 KST),https://feed.bithumb.com/notice/1656481
+2026-12-28T08:30Z,Bithumb,HBAR,,both,,2026-12-30T02:47Z,Temporary Suspension of Deposits and Withdrawals for HBAR (12/29 19:00 KST),https://feed.bithumb.com/notice/1656481
 2026-12-28T08:00Z,Bithumb,LUNA2,,withdrawals,,2026-12-30T00:54Z,Temporary Suspension of Withdrawals for LUNA2 (12/29 18:00 KST),https://feed.bithumb.com/notice/1656480
-2026-12-26T02:24Z,Bithumb,MANTA,,both,,,Temporary Suspension of Deposits and Withdrawals for MANTA,https://feed.bithumb.com/notice/1656405
+2026-12-26T02:24Z,Bithumb,MANTA,,both,,2026-12-30T02:53Z,Temporary Suspension of Deposits and Withdrawals for MANTA,https://feed.bithumb.com/notice/1656405
 2026-12-26T02:15Z,XT.COM,,MANTA,both,,2026-12-27T10:05Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the MANTA Network,https://xtsupport.zendesk.com/hc/en-us/articles/65792095439385
 2026-12-25T15:30Z,Bitunix,,TON,maintenance,,,Wallet Maintenance for TON Network,https://support.bitunix.com/hc/en-us/articles/65784282655769
 2026-12-25T14:33Z,KuCoin,FUEL,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Fuel Network (FUEL),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-fuel-network-fuel?lang=en_US
@@ -13,7 +14,7 @@ published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,tit
 2026-12-25T05:38Z,KuCoin,VERITY,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of VerityAI (VERITY),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-verityai-verity?lang=en_US
 2026-12-25T05:09Z,Bitrue,GALA,,both,,,Notice: Temporary Suspension of GALA Deposits and Withdrawals,https://support.bitrue.com/hc/en-001/articles/65770016789145
 2026-12-25T05:05Z,MEXC,GNOT,,both,,,Suspension of GNOT Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-gnot-deposits-and-withdrawals-17827791540545
-2026-12-25T04:22Z,XT.COM,,XDC,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the XDC Network,https://xtsupport.zendesk.com/hc/en-us/articles/65768773927321
+2026-12-25T04:22Z,XT.COM,,XDC,both,,2026-12-30T02:33Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the XDC Network,https://xtsupport.zendesk.com/hc/en-us/articles/65768773927321
 2026-12-25T04:15Z,XT.COM,,QUBIC,both,,2026-12-26T02:13Z,XT Announcement on the Suspension of Deposit and Withdrawal Services for the QUBIC Network,https://xtsupport.zendesk.com/hc/en-us/articles/65768593271449
 2026-12-24T21:30Z,MEXC,QUBIC,,both,,,Suspension of QUBIC Deposits and Withdrawals,https://www.mexc.com/announcements/article/suspension-of-qubic-deposits-and-withdrawals-17827791540566
 2026-12-24T14:50Z,KuCoin,XNC,,deposits,,,KuCoin Has Temporarily Disabled Deposit Service of Onyxcoin (XNC),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-disabled-deposit-service-of-onyxcoin-xnc?lang=en_US
