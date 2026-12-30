@@ -1,8 +1,8 @@
 published_utc,exchange,coin,network,closed,takes_effect_utc,opened_again_utc,title,notice
 2026-12-30T01:33Z,XT.COM,,POLYGON,both,,,XT Announcement on the Suspension of Deposit and Withdrawal Services for the POLYGON Network,https://xtsupport.zendesk.com/hc/en-us/articles/65921598066073
-2026-12-29T04:36Z,Upbit,HBAR,,both,2026-12-29T15:00Z,,Temporary Suspension of HBAR Deposits and Withdrawals (12/30 00:00 KST),https://upbit.com/service_center/notice?id=6947
+2026-12-29T04:36Z,Upbit,HBAR,,both,,2026-12-30T04:12Z,Temporary Suspension of HBAR Deposits and Withdrawals (12/30 00:00 KST),https://upbit.com/service_center/notice?id=6947
 2026-12-29T03:00Z,Bithumb,SCR,,withdrawals,2026-12-29T09:00Z,,Suspension of Withdrawals for SCR (12/29 18:00 KST),https://feed.bithumb.com/notice/1656483
-2026-12-28T09:28Z,Upbit,LUNA2,,withdrawals,2026-12-29T09:00Z,,Temporary Suspension of LUNA2 Withdrawals (12/29 18:00 KST),https://upbit.com/service_center/notice?id=6945
+2026-12-28T09:28Z,Upbit,LUNA2,,withdrawals,,2026-12-30T04:58Z,Temporary Suspension of LUNA2 Withdrawals (12/29 18:00 KST),https://upbit.com/service_center/notice?id=6945
 2026-12-28T08:55Z,KuCoin,CTC,,both,,,KuCoin Has Temporarily Closed the Deposit and Withdrawal Services of Creditcoin (CTC),https://www.kucoin.com/announcement/en-kucoin-has-temporarily-closed-the-deposit-and-withdrawal-services-of-creditcoin-ctc?lang=en_US
 2026-12-28T08:30Z,Bithumb,HBAR,,both,,2026-12-30T02:47Z,Temporary Suspension of Deposits and Withdrawals for HBAR (12/29 19:00 KST),https://feed.bithumb.com/notice/1656481
 2026-12-28T08:00Z,Bithumb,LUNA2,,withdrawals,,2026-12-30T00:54Z,Temporary Suspension of Withdrawals for LUNA2 (12/29 18:00 KST),https://feed.bithumb.com/notice/1656480
