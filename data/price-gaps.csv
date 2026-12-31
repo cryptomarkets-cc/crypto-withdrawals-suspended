@@ -1,28 +1,30 @@
 day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct,closed_by
-2026-12-31,RAVE,Gate,0.1158,0.054,3,114.4,the exchange's own data
-2026-12-31,SIREN,Gate,0.01794,0.00913,2,96.5,the exchange's own data
+2026-12-31,RAVE,Gate,0.11547,0.0496,3,132.8,the exchange's own data
+2026-12-31,SIREN,Gate,0.01801,0.009105,2,97.8,the exchange's own data
 2026-12-31,HEI,Gate,0.006436,0.00396,2,62.5,the exchange's own data
+2026-12-31,TAC,KuCoin,0.000248,0.0005729999999999999,2,-56.7,the exchange's own data
 2026-12-31,FUEL,KuCoin,0.000694,0.0004705,2,47.5,the exchange's own data
-2026-12-31,TAC,KuCoin,0.0003,0.0005679999999999999,2,-47.2,the exchange's own data
-2026-12-31,GUN,KuCoin,0.0007202,0.0011510000000000001,2,-37.4,the exchange's own data
+2026-12-31,GUN,KuCoin,0.0006801,0.0010925,2,-37.7,the exchange's own data
+2026-12-31,LAT,Gate,0.0001311,9.7e-05,3,35.2,the exchange's own data
+2026-12-31,LAT,Bitget,8.9e-05,0.0001311,3,-32.1,the exchange's own data
 2026-12-31,HEI,KuCoin,0.0038,0.005278,2,-28,the exchange's own data
 2026-12-31,INIT,KuCoin,0.159338,0.215605,2,-26.1,the exchange's own data
-2026-12-31,LAT,KuCoin,8.3e-05,0.0001086,2,-23.6,the exchange's own data
+2026-12-31,LAT,KuCoin,9.7e-05,0.0001311,3,-26,the exchange's own data
 2026-12-31,INIT,MEXC,0.16762,0.215605,2,-22.3,"notice, no resume notice yet"
 2026-12-31,SCR,KuCoin,0.0121,0.01551,4,-22,the exchange's own data
 2026-12-31,INIT,Bitget,0.17069,0.215605,2,-20.8,the exchange's own data
 2026-12-31,KLV,MEXC,0.0003766,0.000314,3,19.9,"notice, no resume notice yet"
 2026-12-31,FUEL,Gate,0.0004704,0.0005823,2,-19.2,the exchange's own data
 2026-12-31,FUEL,Bitget,0.0004706,0.0005822,2,-19.2,the exchange's own data
-2026-12-31,LAT,Bitget,8.83e-05,0.00010595,2,-16.7,the exchange's own data
-2026-12-31,XCN,KuCoin,0.0028619,0.0025960000000000002,2,10.2,the exchange's own data
+2026-12-31,XCN,KuCoin,0.0028245,0.0025575,2,10.4,the exchange's own data
 2026-12-31,INIT,Gate,0.194,0.215605,2,-10,the exchange's own data
+2026-12-31,GALA,MEXC,0.000722,0.000792,4,-8.8,"notice, no resume notice yet"
 2026-12-31,BLUAI,Gate,0.006984,0.006519,3,7.1,the exchange's own data
-2026-12-31,GALA,MEXC,0.000788,0.0008435000000000001,4,-6.6,"notice, no resume notice yet"
 2026-12-31,TAO,KuCoin,163.91,154.4,3,6.2,the exchange's own data
 2026-12-31,PAAL,Gate,0.002326,0.0024705,2,-5.8,the exchange's own data
 2026-12-31,ZIL,KuCoin,0.000994,0.001047,3,-5.1,the exchange's own data
 2026-12-31,JELLYJELLY,KuCoin,0.03297,0.0314925,2,4.7,the exchange's own data
+2026-12-31,KLV,KuCoin,0.000329,0.0003445,3,-4.5,the exchange's own data
 2026-12-31,ONE,Gate,0.0008705,0.0009015,4,-3.4,the exchange's own data
 2026-12-30,RAVE,Gate,0.1218,0.052500000000000005,2,132,the exchange's own data
 2026-12-30,SIREN,Gate,0.01863,0.008895,2,109.4,the exchange's own data
