@@ -1,4 +1,28 @@
 day_utc,coin,exchange,price_usd,median_elsewhere_usd,exchanges_elsewhere,gap_pct,closed_by
+2027-01-02,SIREN,Gate,0.01775,0.009260000000000001,2,91.7,the exchange's own data
+2027-01-02,HEI,Gate,0.006204,0.0034585,2,79.4,the exchange's own data
+2027-01-02,KLV,MEXC,0.0004494,0.0002581,3,74.1,"notice, no resume notice yet"
+2027-01-02,TAC,KuCoin,0.000241,0.0005660000000000001,2,-57.4,the exchange's own data
+2027-01-02,HEI,KuCoin,0.003,0.005060500000000001,2,-40.7,the exchange's own data
+2027-01-02,GUN,KuCoin,0.00081,0.0010925,2,-25.9,the exchange's own data
+2027-01-02,LAT,Bitget,8.81e-05,0.00011674999999999999,2,-24.5,the exchange's own data
+2027-01-02,INIT,KuCoin,0.164766,0.20308500000000002,2,-18.9,the exchange's own data
+2027-01-02,FUEL,KuCoin,0.000553,0.00046655000000000004,2,18.5,the exchange's own data
+2027-01-02,LAT,Gate,0.0001196,0.000101,2,18.4,the exchange's own data
+2027-01-02,ULTIMA,KuCoin,390.07,343.75,2,13.5,the exchange's own data
+2027-01-02,XCN,KuCoin,0.0027995,0.002524,2,10.9,the exchange's own data
+2027-01-02,FUEL,Gate,0.0004663,0.0005099,2,-8.6,the exchange's own data
+2027-01-02,FUEL,Bitget,0.0004668,0.00050965,2,-8.4,the exchange's own data
+2027-01-02,INIT,Bitget,0.18802,0.20308500000000002,2,-7.4,the exchange's own data
+2027-01-02,GALA,MEXC,0.000684,0.0007344999999999999,4,-6.9,"notice, no resume notice yet"
+2027-01-02,INIT,MEXC,0.18954,0.20308500000000002,2,-6.7,"notice, no resume notice yet"
+2027-01-02,BLUAI,Gate,0.006805,0.006378,3,6.7,the exchange's own data
+2027-01-02,ZIL,KuCoin,0.000883,0.000933,3,-5.4,the exchange's own data
+2027-01-02,TAO,KuCoin,153.17,145.36,3,5.4,the exchange's own data
+2027-01-02,ULTIMA,Gate,370,353.78499999999997,2,4.6,the exchange's own data
+2027-01-02,TEL,KuCoin,0.001108,0.001066,2,3.9,the exchange's own data
+2027-01-02,ONE,Gate,0.0007948,0.00082305,4,-3.4,the exchange's own data
+2027-01-02,INIT,Gate,0.19658,0.20308500000000002,2,-3.2,the exchange's own data
 2027-01-01,RAVE,Gate,0.11712,0.05247,2,123.2,the exchange's own data
 2027-01-01,KLV,MEXC,0.0004705,0.000247,3,90.5,"notice, no resume notice yet"
 2027-01-01,SIREN,Gate,0.01805,0.009735,2,85.4,the exchange's own data
